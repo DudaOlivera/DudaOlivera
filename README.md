@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Olá, eu sou a Duda! 💜
+## Olá, eu sou a Duda! 💜
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=800&lines=Python+Developer+%26+Generative+AI;Back-end+%7C+LLMs+%7C+RAG" />
 
@@ -10,35 +10,23 @@
 
 </div>
 
-## Sobre mim
+### Sobre mim
 
 Sou desenvolvedora Back-end Python, graduada em Análise e Desenvolvimento de Sistemas, com atuação profissional em Inteligência Artificial Generativa.
 
 Desenvolvo aplicações utilizando APIs REST, LLMs, RAG e agentes inteligentes, com experiência em integração de sistemas e visão computacional.
 
-## Tecnologias & Ferramentas
 
-**Back-end**
+### Inteligência Artificial
 
-`Python` · `FastAPI` · `REST APIs` · `Pydantic`
+- Inteligência Artificial Generativa
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Agentes de IA
+- Engenharia de Prompts
+- Amazon Bedrock e Ollama
 
-**Inteligência Artificial**
-
-`LLMs` · `RAG` · `Amazon Bedrock` · `Ollama` · `AI Agents` · `Prompt Engineering`
-
-**Banco de dados**
-
-`MongoDB` · `PostgreSQL` · `SQL`
-
-**Infraestrutura e versionamento**
-
-`Docker` · `AWS` · `Git` · `GitHub` · `GitLab`
-
-**Visão Computacional**
-
-`OpenCV` · `EasyOCR`
-
-## Atualmente estudando
+### Atualmente estudando
 
 - Arquiteturas de aplicações com LLMs
 - Agentes inteligentes
