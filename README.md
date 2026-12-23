@@ -16,14 +16,27 @@ Sou desenvolvedora Back-end Python, graduada em Análise e Desenvolvimento de Si
 
 Desenvolvo aplicações utilizando APIs REST, LLMs, RAG e agentes inteligentes, com experiência em integração de sistemas e visão computacional.
 
-## Inteligência Artificial
+## Tecnologias & Ferramentas
 
-- Inteligência Artificial Generativa
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Agentes de IA
-- Engenharia de Prompts
-- Amazon Bedrock e Ollama
+**Back-end**
+
+`Python` · `FastAPI` · `REST APIs` · `Pydantic`
+
+**Inteligência Artificial**
+
+`LLMs` · `RAG` · `Amazon Bedrock` · `Ollama` · `AI Agents` · `Prompt Engineering`
+
+**Banco de dados**
+
+`MongoDB` · `PostgreSQL` · `SQL`
+
+**Infraestrutura e versionamento**
+
+`Docker` · `AWS` · `Git` · `GitHub` · `GitLab`
+
+**Visão Computacional**
+
+`OpenCV` · `EasyOCR`
 
 ## Atualmente estudando
 
