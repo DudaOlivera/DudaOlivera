@@ -16,14 +16,6 @@ Sou desenvolvedora Back-end Python, graduada em Análise e Desenvolvimento de Si
 
 Desenvolvo aplicações utilizando APIs REST, LLMs, RAG e agentes inteligentes, com experiência em integração de sistemas e visão computacional.
 
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,mongodb,postgres,aws,docker,git,github,gitlab,opencv&perline=10" />
-
-</div>
-
 ## Inteligência Artificial
 
 - Inteligência Artificial Generativa
