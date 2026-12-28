@@ -7,6 +7,7 @@
 
 </div>
 
+
 Sou desenvolvedora Back-end Python, graduada em Análise e Desenvolvimento de Sistemas, com atuação profissional em Inteligência Artificial Generativa.
 
 Desenvolvo aplicações utilizando APIs REST, LLMs, RAG e agentes inteligentes, com experiência em integração de sistemas e visão computacional.
